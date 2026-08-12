@@ -11,3 +11,5 @@ Um dos problemas encontrados no código atual foi a falta dos prepared statement
 Outro problema é a falta de garantia dos campos não estarem vazios, mas isso havia sido explicado aula passada (10/08) sobre como o "require" é suficiente;
 
 A proposta da aula de 12/08 é adicionar os prepared satements para proteger o banco de dados de SQL Injections. Esse método protege invasões vindas dos campos de input presentes no nosso site por meio de uma técnica usando códigos se SQL com placeholders e posterior inserção dos inputs no lugar deles. 
+
+Como exemplo, podemos tentar aplicar isso à página de editar e função de atualizar, pois eles utilizam a função select com inputs do usuário. 

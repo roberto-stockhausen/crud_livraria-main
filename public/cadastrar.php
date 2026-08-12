@@ -11,7 +11,6 @@ if($stmt = $conexao->prepare($sql))
 {
     $stmt->bind_param("ssi", $titulo, $autor, $ano);
     $stmt->execute();
-    echo "penis"
 }
 
 

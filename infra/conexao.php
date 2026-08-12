@@ -1,9 +1,9 @@
 <?php
 
-$host = "localhost:3308";
+$host = "Localhost";
 $usuario = "root";
 $senha = "root";
-$banco = "livraria_roberto_m1";
+$banco = "livraria_roberto";
 
 $conexao = new mysqli($host, $usuario, $senha, $banco);
 

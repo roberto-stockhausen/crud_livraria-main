@@ -3,8 +3,12 @@
 include "../infra/conexao.php";
 
 $id = $_GET["id"];
-$sql = "SELECT * FROM livros WHERE id = $id";
-$resultado = mysqli_query($conexao, $sql );
+$sql = "SELECT * FROM livros WHERE id = (?)";
+if($stmt = $conexao->prepare($sql))
+{
+    $stmt->bind_param("i", $id);
+    $resultado = $stmt->execute();
+}
 
 $livro =mysqli_fetch_assoc($resultado);
 
